@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 13,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 14,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -370,13 +370,16 @@ window.TRIP_DATA = {
             { name: 'Propaganda Bistro', note: '4.3★ · 文青越式小館' },
             { name: 'Quán Bụi Garden', note: '4.4★ · 道地又乾淨' }
           ] } },
-        { id: 'hcm4-13', time: '20:45', cat: '景點', title: '★ Blank Sky Lounge（Landmark 81 · 75F）', subtitle: '越南最高樓 461m · 免觀景台門票',
-          lat: 10.7950, lng: 106.7218,
-          meta: [{ icon: 'car', text: '🚈 捷運 Nhà hát Thành phố → Tân Cảng · 約 10 分' }, { icon: 'ticket', text: '不用買門票，點一杯飲料就能上去' }],
-          tip: '⭐ 今天第二種夕陽／夜景視角 —— 水面看完換高空看。\n⭐ 省錢重點：75–76 樓不需要觀景台門票（兩人約省 NT$1,400），點飲料入場即可。有服裝規定，別穿拖鞋短褲' },
+        { id: 'hcm4-13', time: '20:45', cat: '景點', title: '★ 守添西貢河濱公園（免費夜景）', subtitle: 'Công viên bờ sông Sài Gòn, Thủ Thiêm · 隔河正對第一郡天際線',
+          lat: 10.7785, lng: 106.7105,
+          meta: [{ icon: 'car', text: '📱 Grab · 過守添隧道約 10 分' }, { icon: 'ticket', text: '完全免費 · 無服裝規定 · 不限時' }, { icon: 'clock', text: '戶外公園，晚上也開放' }],
+          tip: '⭐ 這就是你想拍的那個點 —— 2023 年底才開的新公園，20 公頃、沿河 600 公尺，從 Ba Son 橋一路到守添隧道。隔著西貢河正對 Bitexco、白藤碼頭、整排第一郡天際線。\n⭐ 為什麼放今天：遊船就停在白藤碼頭，這個公園**就在正對岸** —— 下船吃完飯 Grab 10 分鐘就到，而且你白天剛從水上看過一次，晚上換對岸的角度看第二次。\n⭐ 免費、沒有服裝規定、空間大可以慢慢架手機，比高空酒吧好拍太多。\n⚠️ 那一帶有好幾個相鄰的點（河濱公園、守添隧道觀景堤），出發前在地圖上把確切位置釘好。\n⚠️ Ba Son 橋的人行道不確定是否開放，用 Grab 走隧道最保險；捷運 Ba Son 站在對岸（第一郡側），走過去不一定通',
+          alts: { label: '替代方案：想上高空就改這個', items: [
+            { name: 'Blank Sky Lounge（Landmark 81 · 75F）', note: '461m 高空 · 免觀景台門票，點一杯飲料就能上（兩人約省 NT$1,400）· ⚠️ 有服裝規定，別穿拖鞋短褲 · 捷運 Tân Cảng 站' }
+          ] } },
         { id: 'hcm4-14', time: '22:15', cat: '住宿', title: '回飯店 · 收行李', subtitle: '明天只剩半天',
           lat: 10.7785, lng: 106.6950,
-          meta: [{ icon: 'car', text: '🚈 捷運（末班 23:30）／📱 Grab' }] }
+          meta: [{ icon: 'car', text: '📱 Grab · 約 15 分' }] }
       ]
     },
     {
