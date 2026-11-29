@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 10,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 11,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -79,10 +79,11 @@ window.TRIP_DATA = {
         { id: 'bk-5', name: '🟡 Blank Sky Lounge 訂位（12/4 20:45）', note: 'Landmark 81 · 75F · 免觀景台門票，點飲料入場 · ⚠️ 有服裝規定，別穿拖鞋短褲' },
         { id: 'bk-6', name: '🟡 Day4 晚餐訂位（12/4 19:15）', note: '下船後在碼頭／同起街一帶 · 週五晚上好餐廳會滿 · Secret Garden／Propaganda／Quán Bụi Garden 擇一' },
         { id: 'bk-7b', name: '🟡 Rose Spa DAKAO 預約（12/4 13:00）', note: 'IG 私訊 @rosespa_dakao · Combo 5「massage trị liệu + gội dưỡng sinh」按摩+洗頭各 1 小時 799,000 VND · ⚠️ 順便確認門市地址（36 Trần Quang Khải 還是 19A Mai Thị Lựu）與是否要訂金' },
-        { id: 'bk-7', name: '🟡 Day3 按摩訂位（12/3 21:00 · 可選）', note: '第一郡 · 60 分鐘約 300,000–500,000 VND · 找 Google 4.5★ 以上、有明確標價的店 · Day2 逛完若腳酸，當晚也可以臨時加一場足底' },
+        { id: 'bk-7', name: '🟡 Day2 按摩訂位（12/2 20:00）', note: '第一郡 · 60 分鐘約 300,000–500,000 VND · 找 Google 4.5★ 以上、有明確標價的店 · 逛街日當晚，解腳酸用' },
         { id: 'bk-8', name: '🟢 HCMC Metro APP 註冊綁卡', note: '捷運一日券 40,000 VND 只能在 APP 買，外國人只能刷信用卡 · 出發前先弄好' },
         { id: 'bk-9', name: '🟢 下載 Grab 並綁卡', note: '叫車、叫機車、外送都靠它' },
         { id: 'bk-10', name: '🟢 飯店備註要高樓層', note: 'Jovia 最多人抱怨隔音 · 可以先在訂房平台留言，或 check-in 當場講' },
+        { id: 'bk-12', name: '🟡 Day1 雙層觀光巴士（12/1 18:00）', note: '夜間單圈 · 線上約 7 USD、現場 145,000 VND · 歌劇院前紅色票亭兌票 · ⚠️ 先排先上制，線上買也不保證班次，提早 15 分鐘去排' },
         { id: 'bk-11', name: '🟢 列印行程單 + e-visa 紙本', note: '⚠️ 去程已重訂（VN581），要印的是「新的那張」· 回程 VN580 代號 DU9GP8 · 舊的 VJ885 那張已退票別帶錯' }
       ]
     },
@@ -174,29 +175,37 @@ window.TRIP_DATA = {
           lat: 10.7797, lng: 106.6922,
           meta: [{ icon: 'walk', text: '🚶 統一宮走路 8 分（離飯店只有 4 分）' }, { icon: 'ticket', text: '約 40,000 VND' }, { icon: 'clock', text: '07:30–17:30' }],
           tip: '⚠️ 三樓的橙劑（落葉劑）展區照片非常沉重，心理準備一下。館外的戰機、坦克是免費區' },
-        { id: 'hcm1-7', time: '16:45', cat: '購物', title: 'Blume 香水', subtitle: '185 Võ Văn Tần · d\'Annam 越南本土香水',
+        { id: 'hcm1-7', time: '16:30', cat: '購物', title: 'Blume 香水', subtitle: '185 Võ Văn Tần · d\'Annam 越南本土香水',
           lat: 10.7793, lng: 106.6858,
           meta: [{ icon: 'walk', text: '🚶 博物館沿 Võ Văn Tần 走 10 分' }],
           photos: [{ src: 'photos/blume.jpg', caption: 'Blume 香水 · 185 Võ Văn Tần —— 跟戰爭遺跡博物館（28 Võ Văn Tần）同一條街' }],
           tip: '小瓶裝好帶又好送人；店員會幫你試香，不用急著決定' },
-        { id: 'hcm1-8', time: '17:45', cat: '住宿', title: '回飯店 Check-in · 沖個澡', subtitle: '⚠️ 記得要求高樓層',
+        { id: 'hcm1-8', time: '17:10', cat: '住宿', title: '回飯店 Check-in · 放東西', subtitle: '⚠️ 記得要求高樓層 · 快速進出',
           lat: 10.7785, lng: 106.6950,
-          meta: [{ icon: 'car', text: '📱 Grab 5 分／🚶 走路 15 分' }],
-          tip: '⭐ 四點多起床到現在，先休息一下再出門吃晚餐。Check-in 時直接開口要高樓層（越高越好）' },
-        { id: 'hcm1-9', time: '19:00', cat: '晚餐', title: '濱城夜市 Bến Thành Street Food', subtitle: '白天的市場，晚上外面街上變夜市',
+          meta: [{ icon: 'car', text: '📱 Grab 5 分' }, { icon: 'clock', text: '⏱ 只有 30 分鐘，洗把臉就走' }],
+          tip: '⭐ Check-in 時直接開口要高樓層（越高越好）。等一下要去搭巴士，別拖太久' },
+        { id: 'hcm1-9', time: '17:45', cat: '交通', title: '歌劇院售票亭 · 兌換巴士票', subtitle: 'City Sightseeing 紅色票亭（歌劇院前）',
+          lat: 10.7769, lng: 106.7030,
+          meta: [{ icon: 'car', text: '📱 Grab · 飯店約 6 分' }, { icon: 'ticket', text: '夜間單圈 145,000 VND（線上 7 USD）' }],
+          tip: '⚠️ 先排先上制，線上買票也不保證搭得上指定班次 —— 提早 15 分鐘來排。\n⚠️ 另一家 Hop On Hop Off 的售票亭在西貢中央郵局裡，兩家都從這一帶發車' },
+        { id: 'hcm1-10', time: '18:00', cat: '景點', title: '★ 雙層敞篷觀光巴士（夜間單圈）', subtitle: '約 50–60 分鐘 · 不可中途下車',
+          lat: 10.7769, lng: 106.7030, booked: '★ 建議線上先買',
+          meta: [{ icon: 'clock', text: '夜間路線 16:30–21:00' }, { icon: 'ticket', text: '約 NT$174–225／人' }],
+          tip: '⭐ 為什麼是 18:00 不是 17:30：日落 17:30，但從市區街道的巴士上其實看不到太陽本身（四周都是大樓）。真正好看的是日落之後的藍調時刻（17:45–18:15）加上街燈陸續亮起 —— 18:00 發車正好整段吃到。\n⭐ 這也是今天唯一「坐著」的一小時，04:30 起床到現在剛好休息。\n⚠️ 夜間班次是單圈不能中途下車；要隨上隨下得買日間票（09:00–16:30）' },
+        { id: 'hcm1-11', time: '19:30', cat: '晚餐', title: '濱城夜市 Bến Thành Street Food', subtitle: '白天的市場，晚上外面街上變夜市',
           lat: 10.7716, lng: 106.6960,
-          meta: [{ icon: 'walk', text: '🚶 飯店走路 9 分' }, { icon: 'clock', text: '18:00–23:00' }],
+          meta: [{ icon: 'walk', text: '🚶 巴士下車點走路 10 分' }, { icon: 'clock', text: '18:00–23:00' }],
           tip: '⚠️ 一定要先看菜單價格再坐下，有些攤會事後加價。海鮮先問清楚是「一公斤」還是「一份」',
           alts: { label: '餐廳備案（3 間 · Google 高評價）', items: [
             { name: 'Bánh Mì Huỳnh Hoa', note: '4.4★ · 全市最有名的越式法國麵包，走路 8 分' },
             { name: 'Nhà Hàng Ngon 138', note: '4.2★ · 一次吃遍越南小吃，觀光客友善' },
             { name: 'Phở Hòa Pasteur', note: '4.3★ · 老字號河粉' }
           ] } },
-        { id: 'hcm1-10', time: '20:30', cat: '咖啡', title: '阮惠步行街 · 市政廳夜景 · 咖啡公寓', subtitle: '三個點走路 5 分內',
+        { id: 'hcm1-12', time: '20:45', cat: '咖啡', title: '阮惠步行街 · 市政廳夜景 · 咖啡公寓', subtitle: '三個點走路 5 分內',
           lat: 10.7743, lng: 106.7040,
           meta: [{ icon: 'walk', text: '🚶 夜市走路 12 分' }, { icon: 'clock', text: '咖啡廳多開到 22:00 後' }],
           tip: '咖啡公寓搭電梯要付 3,000–5,000 VND，或走樓梯。挑有陽台的那幾間才拍得到街景。\n⚠️ 這裡看不到夕陽 —— 陽台面向步行街，西邊被 Bitexco 擋住。夕陽留給 Day4 的遊船與 Landmark 81。\n⭐ 這一帶是 Day4 早上穿奧黛跟拍的主場地，今天先探好角度' },
-        { id: 'hcm1-11', time: '22:00', cat: '住宿', title: '回飯店休息', subtitle: '明天是逛街日，要走很多路',
+        { id: 'hcm1-13', time: '22:00', cat: '住宿', title: '回飯店休息', subtitle: '明天是逛街日，要走很多路',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'walk', text: '🚶 走路 13 分／📱 Grab 5 分' }] }
       ]
@@ -253,7 +262,11 @@ window.TRIP_DATA = {
           lat: 10.7729, lng: 106.7005,
           meta: [{ icon: 'walk', text: '🚶 老公寓走路 2 分' }, { icon: 'clock', text: '09:30–22:00' }],
           tip: '⭐ 超市價格透明不用殺價，是買伴手禮最省事的地方。⚠️ 魚露、醬料必須託運' },
-        { id: 'hcm2-11', time: '20:15', cat: '晚餐', title: '第一郡晚餐', subtitle: '逛一整天，吃頓好的犒賞',
+        { id: 'hcm2-11', time: '20:00', cat: '手作', title: '★ 越式按摩 / SPA', subtitle: '走了一整天的犒賞 · 60 分鐘',
+          lat: 10.7760, lng: 106.7000,
+          meta: [{ icon: 'walk', text: '🚶 高島屋周邊走路 5 分' }, { icon: 'ticket', text: '60 分鐘約 300,000–500,000 VND' }],
+          tip: '⭐ 排在吃飯前：剛逛完腳最酸，按完再去吃飯、回飯店直接睡。\n找 Google 4.5★ 以上、有明確標價的店；小費另計約 50,000–100,000 VND。⭐ 先訂位，晚上很滿。\n⚠️ 跟 Day4 的 Rose Spa 性質不同 —— 這場是解腳酸的一般按摩，那場是中草藥按摩＋洗頭' },
+        { id: 'hcm2-12', time: '21:15', cat: '晚餐', title: '第一郡晚餐', subtitle: '逛一整天，吃頓好的犒賞',
           lat: 10.7745, lng: 106.7020,
           meta: [{ icon: 'walk', text: '🚶 高島屋周邊' }],
           alts: { label: '餐廳備案（3 間）', items: [
@@ -261,10 +274,10 @@ window.TRIP_DATA = {
             { name: 'Propaganda Bistro', note: '4.3★ · 文青越式小館' },
             { name: 'Quán Bụi Garden', note: '4.4★ · 道地又乾淨' }
           ] } },
-        { id: 'hcm2-12', time: '21:30', cat: '住宿', title: '回飯店 ·（腳酸可加個足底按摩）', subtitle: '今天走最多的一天',
+        { id: 'hcm2-13', time: '22:30', cat: '住宿', title: '回飯店休息', subtitle: '今天走最多的一天',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'walk', text: '🚶 走路 13 分／📱 Grab 5 分' }],
-          tip: '⭐ 第一郡到處都有按摩店，60 分鐘足底約 200,000–300,000 VND。明天整天坐車，今晚先把腳顧好' }
+          tip: '明天 08:00 團車就來接了，早點睡' }
       ]
     },
     {
@@ -290,10 +303,9 @@ window.TRIP_DATA = {
         { id: 'hcm3-6', time: '19:30', cat: '晚餐', title: '飯店附近晚餐', subtitle: '坐一整天車，今天吃輕鬆的',
           lat: 10.7730, lng: 106.6985,
           meta: [{ icon: 'walk', text: '🚶 走路' }] },
-        { id: 'hcm3-7', time: '21:00', cat: '手作', title: '越式按摩 / SPA（可選）', subtitle: '逛街日＋坐車日之後的犒賞',
+        { id: 'hcm3-7', time: '21:00', cat: '住宿', title: '回飯店 · 早點休息', subtitle: '明天 07:00 起床穿奧黛',
           lat: 10.7785, lng: 106.6950,
-          meta: [{ icon: 'walk', text: '🚶 第一郡到處都有' }, { icon: 'ticket', text: '60 分鐘約 300,000–500,000 VND' }],
-          tip: '找 Google 4.5★ 以上、有明確標價的店；小費另計約 50,000–100,000 VND。⭐ 先訂位，晚上很滿。\n⭐ 排在今天的理由：前一天逛街走到腳軟、今天又坐了 4 小時車。\n⚠️ 明天下午已經排了 Rose Spa 的按摩＋洗頭兩小時 —— 覺得兩天連做太多，今天這場可以只做足底 30 分，或直接跳過' }
+          tip: '⭐ 按摩已經移到昨晚了，今天坐一整天車，回來洗個澡早點睡。\n明天是奧黛跟拍＋日落遊船，這趟最美的一天' }
       ]
     },
     {
