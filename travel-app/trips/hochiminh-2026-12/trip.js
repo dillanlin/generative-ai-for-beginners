@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 11,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 12,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -83,7 +83,7 @@ window.TRIP_DATA = {
         { id: 'bk-8', name: '🟢 HCMC Metro APP 註冊綁卡', note: '捷運一日券 40,000 VND 只能在 APP 買，外國人只能刷信用卡 · 出發前先弄好' },
         { id: 'bk-9', name: '🟢 下載 Grab 並綁卡', note: '叫車、叫機車、外送都靠它' },
         { id: 'bk-10', name: '🟢 飯店備註要高樓層', note: 'Jovia 最多人抱怨隔音 · 可以先在訂房平台留言，或 check-in 當場講' },
-        { id: 'bk-12', name: '🟡 Day1 雙層觀光巴士（12/1 18:00）', note: '夜間單圈 · 線上約 7 USD、現場 145,000 VND · 歌劇院前紅色票亭兌票 · ⚠️ 先排先上制，線上買也不保證班次，提早 15 分鐘去排' },
+        { id: 'bk-12', name: '🟡 Day1 雙層觀光巴士（12/1 18:00）', note: '夜間單圈 · 線上約 7 USD、現場 145,000 VND · 歌劇院前紅色票亭兌票 · ⚠️ 先排先上制，線上買也不保證班次 —— 行程已預留 17:30–18:00 整整 30 分鐘排隊' },
         { id: 'bk-11', name: '🟢 列印行程單 + e-visa 紙本', note: '⚠️ 去程已重訂（VN581），要印的是「新的那張」· 回程 VN580 代號 DU9GP8 · 舊的 VJ885 那張已退票別帶錯' }
       ]
     },
@@ -171,23 +171,23 @@ window.TRIP_DATA = {
           alts: { label: '附近備案（1 個）', items: [
             { name: '金龍水上木偶劇院', note: '55B Nguyễn Thị Minh Khai · 走路 5 分 · 傳統水上木偶戲約 50 分鐘' }
           ] } },
-        { id: 'hcm1-6', time: '15:15', cat: '景點', title: '戰爭遺跡博物館', subtitle: '越戰主題 · 館藏震撼',
+        { id: 'hcm1-6', time: '15:00', cat: '景點', title: '戰爭遺跡博物館', subtitle: '越戰主題 · 館藏震撼',
           lat: 10.7797, lng: 106.6922,
           meta: [{ icon: 'walk', text: '🚶 統一宮走路 8 分（離飯店只有 4 分）' }, { icon: 'ticket', text: '約 40,000 VND' }, { icon: 'clock', text: '07:30–17:30' }],
           tip: '⚠️ 三樓的橙劑（落葉劑）展區照片非常沉重，心理準備一下。館外的戰機、坦克是免費區' },
-        { id: 'hcm1-7', time: '16:30', cat: '購物', title: 'Blume 香水', subtitle: '185 Võ Văn Tần · d\'Annam 越南本土香水',
+        { id: 'hcm1-7', time: '16:10', cat: '購物', title: 'Blume 香水', subtitle: '185 Võ Văn Tần · d\'Annam 越南本土香水',
           lat: 10.7793, lng: 106.6858,
           meta: [{ icon: 'walk', text: '🚶 博物館沿 Võ Văn Tần 走 10 分' }],
           photos: [{ src: 'photos/blume.jpg', caption: 'Blume 香水 · 185 Võ Văn Tần —— 跟戰爭遺跡博物館（28 Võ Văn Tần）同一條街' }],
           tip: '小瓶裝好帶又好送人；店員會幫你試香，不用急著決定' },
-        { id: 'hcm1-8', time: '17:10', cat: '住宿', title: '回飯店 Check-in · 放東西', subtitle: '⚠️ 記得要求高樓層 · 快速進出',
+        { id: 'hcm1-8', time: '16:50', cat: '住宿', title: '回飯店 Check-in · 放東西', subtitle: '⚠️ 記得要求高樓層 · 快速進出',
           lat: 10.7785, lng: 106.6950,
-          meta: [{ icon: 'car', text: '📱 Grab 5 分' }, { icon: 'clock', text: '⏱ 只有 30 分鐘，洗把臉就走' }],
-          tip: '⭐ Check-in 時直接開口要高樓層（越高越好）。等一下要去搭巴士，別拖太久' },
-        { id: 'hcm1-9', time: '17:45', cat: '交通', title: '歌劇院售票亭 · 兌換巴士票', subtitle: 'City Sightseeing 紅色票亭（歌劇院前）',
+          meta: [{ icon: 'car', text: '📱 Grab · Blume 約 5 分' }, { icon: 'clock', text: '⏱ 25 分鐘 · 17:15 一定要出門' }],
+          tip: '⭐ Check-in 時直接開口要高樓層（越高越好）。\n⚠️ 17:15 務必出門叫車 —— 叫車等 5 分 + 車程 6 分，才趕得上 17:30 到售票亭' },
+        { id: 'hcm1-9', time: '17:30', cat: '交通', title: '歌劇院售票亭 · 兌票排隊', subtitle: 'City Sightseeing 紅色票亭（歌劇院前）',
           lat: 10.7769, lng: 106.7030,
-          meta: [{ icon: 'car', text: '📱 Grab · 飯店約 6 分' }, { icon: 'ticket', text: '夜間單圈 145,000 VND（線上 7 USD）' }],
-          tip: '⚠️ 先排先上制，線上買票也不保證搭得上指定班次 —— 提早 15 分鐘來排。\n⚠️ 另一家 Hop On Hop Off 的售票亭在西貢中央郵局裡，兩家都從這一帶發車' },
+          meta: [{ icon: 'car', text: '📱 Grab · 飯店 6 分 + 叫車等 5 分（17:15 出門）' }, { icon: 'clock', text: '⏱ 預留 30 分鐘排隊' }, { icon: 'ticket', text: '夜間單圈 145,000 VND（線上 7 USD）' }],
+          tip: '⚠️ 這 30 分鐘是純排隊用的 —— 先排先上制，線上買票也不保證搭得上指定班次，尖峰時段有人排到 50 分鐘。\n⭐ 如果很快就兌完票，旁邊就是歌劇院跟同起街，隨便晃都很好拍，不會浪費。\n⚠️ 另一家 Hop On Hop Off 的售票亭在西貢中央郵局裡（走路 5 分），紅色票亭這家排太長可以過去問' },
         { id: 'hcm1-10', time: '18:00', cat: '景點', title: '★ 雙層敞篷觀光巴士（夜間單圈）', subtitle: '約 50–60 分鐘 · 不可中途下車',
           lat: 10.7769, lng: 106.7030, booked: '★ 建議線上先買',
           meta: [{ icon: 'clock', text: '夜間路線 16:30–21:00' }, { icon: 'ticket', text: '約 NT$174–225／人' }],
