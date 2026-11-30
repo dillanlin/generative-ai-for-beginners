@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 14,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 15,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -75,10 +75,9 @@ window.TRIP_DATA = {
         { id: 'bk-1', name: '🔴 e-visa（兩人）', note: '官網 evisa.gov.vn · 25 USD／人 · 審核約 3 個工作天 · ⚠️ 最晚 11/17 前送件（出發前兩週）· 沒辦就上不了飛機' },
         { id: 'bk-2', name: '🔴 Day3 湄公河一日遊', note: 'KKday／Klook · 約 NT$350–900／人 · 訂時填 Jovia Hotel（132 Lý Tự Trọng）就有免費接送 · ⚠️ 這天不是自由行，一定要跟團' },
         { id: 'bk-3', name: '🔴 Day4 西貢河日落遊船', note: '12/4（五）17:00 開船 · Klook 買一送一 · 兩人約 NT$894 · ⚠️ 訂前確認開船時間與「自行前往」不含接送 · 碼頭 Bến Bạch Đằng' },
-        { id: 'bk-4', name: '🟡 跟拍攝影師（12/4 08:30）', note: '小紅書私訊「微藍攝影」· 1 小時 ¥699 送 10 張精修 · 要問：① 當天有空嗎 ② 交通費含不含 ③ 精修交件時間 ④ 訂金怎麼付 ⑤ 取消改期規定 ⑥ 要不要加訂第二小時拍花咖' },
-        { id: 'bk-5', name: '🟡 Blank Sky Lounge 訂位（12/4 20:45）', note: 'Landmark 81 · 75F · 免觀景台門票，點飲料入場 · ⚠️ 有服裝規定，別穿拖鞋短褲' },
+        { id: 'bk-5', name: '🟢 Blank Sky Lounge 訂位（備案）', note: '⭐ Day4 晚上主要去守添河濱公園（免費），這間是下雨或想坐著喝一杯的備案 · Landmark 81 · 75F · 免觀景台門票，點飲料入場 · ⚠️ 有服裝規定，別穿拖鞋短褲' },
         { id: 'bk-6', name: '🟡 Day4 晚餐訂位（12/4 19:15）', note: '下船後在碼頭／同起街一帶 · 週五晚上好餐廳會滿 · Secret Garden／Propaganda／Quán Bụi Garden 擇一' },
-        { id: 'bk-7b', name: '🟡 Rose Spa DAKAO 預約（12/4 13:00）', note: 'IG 私訊 @rosespa_dakao · Combo 5「massage trị liệu + gội dưỡng sinh」按摩+洗頭各 1 小時 799,000 VND · ⚠️ 順便確認門市地址（36 Trần Quang Khải 還是 19A Mai Thị Lựu）與是否要訂金' },
+        { id: 'bk-7b', name: '🟡 Rose Spa DAKAO 預約（12/4 14:00）', note: 'IG 私訊 @rosespa_dakao · Combo 5「massage trị liệu + gội dưỡng sinh」按摩+洗頭各 1 小時 799,000 VND · ⚠️ 順便確認門市地址（36 Trần Quang Khải 還是 19A Mai Thị Lựu）與是否要訂金' },
         { id: 'bk-7', name: '🟡 Day2 按摩訂位（12/2 20:00）', note: '第一郡 · 60 分鐘約 300,000–500,000 VND · 找 Google 4.5★ 以上、有明確標價的店 · 逛街日當晚，解腳酸用' },
         { id: 'bk-8', name: '🟢 HCMC Metro APP 註冊綁卡', note: '捷運一日券 40,000 VND 只能在 APP 買，外國人只能刷信用卡 · 出發前先弄好' },
         { id: 'bk-9', name: '🟢 下載 Grab 並綁卡', note: '叫車、叫機車、外送都靠它' },
@@ -124,6 +123,55 @@ window.TRIP_DATA = {
         { id: 'hcm-f4', name: '蛋咖啡 Cà phê trứng', note: '河內來的，胡志明也很多店有' },
         { id: 'hcm-f5', name: '春捲 / 生春捲 Gỏi cuốn', note: '路邊攤就很好吃' },
         { id: 'hcm-f6', name: '碎米飯 Cơm tấm', note: '西貢的招牌，配烤豬排' }
+      ]
+    },
+    {
+      id: 'pack-doc', icon: 'plane', tone: 'blue',
+      title: '🧳 行李 ① 證件 · 錢 · 3C',
+      items: [
+        { id: 'pd-1', name: '護照（兩本）', note: '⚠️ 效期要到 2027/06 之後 · 越南要求離境日起算六個月' },
+        { id: 'pd-2', name: 'e-visa 紙本 ×2', note: '⚠️ 一定要印出來 · 落地櫃台和航空公司都會看紙本' },
+        { id: 'pd-3', name: '機票行程單（新的那張）', note: '去程 VN581 12/1 07:30 · 回程 VN580 12/5 17:45（DU9GP8）· ⚠️ 舊的 VJ885 已退票，別印錯' },
+        { id: 'pd-4', name: '飯店訂房確認單', note: 'Jovia Hotel 132 Lý Tự Trọng · 給 Grab 司機看最快' },
+        { id: 'pd-5', name: '旅遊平安險／不便險', note: '手機存電子檔就好' },
+        { id: 'pd-6', name: '信用卡（兩張不同家）', note: 'Grab 和 HCMC Metro APP 都只能刷卡 · 一張被鎖還有備援' },
+        { id: 'pd-7', name: '台幣現金（換越南盾）', note: '⭐ 機場只換夠搭車的錢，市區金店（濱城市場附近）匯率好很多 · 兩人五天抓 NT$6,000–8,000' },
+        { id: 'pd-8', name: '手機腳架／自拍棒', note: '★ 這趟一定要帶 —— Day4 穿奧黛要自己拍，沒腳架只能互拍沒有合照' },
+        { id: 'pd-9', name: '行動電源', note: '⚠️ 只能放隨身行李，托運會被攔 · 一天靠 Grab 和 Google Maps 很耗電' },
+        { id: 'pd-10', name: '充電線 · 插頭', note: '越南電壓 220V，插座跟台灣的扁頭通用，不用轉接頭 · 帶個一分三比較省插座' },
+        { id: 'pd-11', name: 'eSIM／網路卡', note: '落地才開通 · 沒網路叫不到 Grab' }
+      ]
+    },
+    {
+      id: 'pack-wear', icon: 'bag', tone: 'teal',
+      title: '🧳 行李 ② 衣物 · 鞋 · 盥洗',
+      items: [
+        { id: 'pw-1', name: '短袖短裙短褲 ×5 套', note: '12 月是乾季 · 白天 31–33°C，日夜溫差不大' },
+        { id: 'pw-2', name: '薄外套／長袖一件', note: '晚上 23–25°C 不冷，但室內和巴士冷氣很強' },
+        { id: 'pw-3', name: '好走的鞋', note: '★ Day2 一整天逛街走路 · 這趟最該帶的不是美鞋是好鞋' },
+        { id: 'pw-4', name: '一套可以弄髒的衣服 + 涼鞋', note: '★ Day3 湄公河 · 上下小船會濕、泥巴地' },
+        { id: 'pw-5', name: '泳衣 ×2', note: 'Jovia 有頂樓泳池' },
+        { id: 'pw-6', name: '不是拖鞋的鞋一雙', note: '⚠️ 萬一改去 Blank Sky Lounge（Landmark 81）有服裝規定' },
+        { id: 'pw-7', name: '盥洗用品 · 保養品', note: '⚠️ 100ml 以上要托運 · 飯店通常只有沐浴乳洗髮乳' },
+        { id: 'pw-8', name: '薄毛巾／手帕', note: '很會流汗' },
+        { id: 'pw-9', name: '墨鏡 · 帽子', note: '中午太陽很烈' }
+      ]
+    },
+    {
+      id: 'pack-care', icon: 'pill', tone: 'amber',
+      title: '🧳 行李 ③ 藥品 · 防護 · 這趟特別要帶的',
+      items: [
+        { id: 'pc-1', name: '腸胃藥 · 止瀉藥', note: '★ 最重要的一項 · 路邊攤和冰塊是最常出事的地方' },
+        { id: 'pc-2', name: '防蚊液', note: '★ Day3 湄公河果園蚊子很多' },
+        { id: 'pc-3', name: 'SPF50+ 防曬', note: 'Day3 整天在船上和戶外' },
+        { id: 'pc-4', name: '耳塞', note: '★ Jovia 最多人抱怨的就是隔音 · 一對耳塞省掉一晚睡不好' },
+        { id: 'pc-5', name: '感冒藥 · 止痛藥 · 腸胃散', note: '台灣帶習慣的比較安心' },
+        { id: 'pc-6', name: '可折疊購物袋 ×2', note: '★ Day2 是逛街日，東西會比想像的多' },
+        { id: 'pc-7', name: '放奧黛的袋子（紙袋或防塵套）', note: '★ Day4 取件後要提一整天 · 訂做的奧黛折到會皺' },
+        { id: 'pc-8', name: '行李秤', note: '⚠️ 回程 VN580 托運有重量上限，買太多會在機場現場加錢' },
+        { id: 'pc-9', name: '前背式小包／有拉鍊的斜背包', note: '⚠️ 胡志明市飛車搶包是真的 · 手機不要邊走邊拿在手上' },
+        { id: 'pc-10', name: '面紙 · 濕紙巾', note: '路邊攤和公廁常常沒有' },
+        { id: 'pc-11', name: '回程托運 vs 隨身 分清楚', note: '⚠️ 托運：魚露、醬料、香水、MAROU 巧克力（怕熱，用衣服包）· 隨身：行動電源、證件、相機' }
       ]
     },
     {
@@ -204,7 +252,7 @@ window.TRIP_DATA = {
         { id: 'hcm1-12', time: '20:45', cat: '咖啡', title: '阮惠步行街 · 市政廳夜景 · 咖啡公寓', subtitle: '三個點走路 5 分內',
           lat: 10.7743, lng: 106.7040,
           meta: [{ icon: 'walk', text: '🚶 夜市走路 12 分' }, { icon: 'clock', text: '咖啡廳多開到 22:00 後' }],
-          tip: '咖啡公寓搭電梯要付 3,000–5,000 VND，或走樓梯。挑有陽台的那幾間才拍得到街景。\n⚠️ 這裡看不到夕陽 —— 陽台面向步行街，西邊被 Bitexco 擋住。夕陽留給 Day4 的遊船與 Landmark 81。\n⭐ 這一帶是 Day4 早上穿奧黛跟拍的主場地，今天先探好角度' },
+          tip: '咖啡公寓搭電梯要付 3,000–5,000 VND，或走樓梯。挑有陽台的那幾間才拍得到街景。\n⚠️ 這裡看不到夕陽 —— 陽台面向步行街，西邊被 Bitexco 擋住。夕陽留給 Day4 的遊船與 Landmark 81。\n⭐ 這一帶是 Day4 穿奧黛自己拍的主場地，今天先探好角度' },
         { id: 'hcm1-13', time: '22:00', cat: '住宿', title: '回飯店休息', subtitle: '明天是逛街日，要走很多路',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'walk', text: '🚶 走路 13 分／📱 Grab 5 分' }] }
@@ -305,63 +353,54 @@ window.TRIP_DATA = {
           meta: [{ icon: 'walk', text: '🚶 走路' }] },
         { id: 'hcm3-7', time: '21:00', cat: '住宿', title: '回飯店 · 早點休息', subtitle: '明天 07:00 起床穿奧黛',
           lat: 10.7785, lng: 106.6950,
-          tip: '⭐ 按摩已經移到昨晚了，今天坐一整天車，回來洗個澡早點睡。\n明天是奧黛跟拍＋日落遊船，這趟最美的一天' }
+          tip: '⭐ 按摩已經移到昨晚了，今天坐一整天車，回來洗個澡早點睡。\n明天是奧黛外拍＋日落遊船，這趟最美的一天' }
       ]
     },
     {
-      n: 4, date: '2026-12-04', title: '★ 奧黛跟拍 · 日落遊船',
+      n: 4, date: '2026-12-04', title: '★ 奧黛外拍 · 日落遊船',
       items: [
-        { id: 'hcm4-1', time: '07:00', cat: '早餐', title: '飯店早餐 · 妝髮先弄好', subtitle: '今天是這趟最美的一天',
+        { id: 'hcm4-1', time: '09:00', cat: '早餐', title: '飯店早餐 · 妝髮先弄好', subtitle: '今天是這趟最美的一天 · 睡飽再出門',
           lat: 10.7785, lng: 106.6950,
           tip: '⭐ 帶一個托特包：裡面放一套便服 + 奧黛的防塵袋。奧黛要穿到中午，換下來之後帶回飯店' },
-        { id: 'hcm4-2', time: '07:45', cat: '購物', title: '★ 濱城市場取奧黛 · 換上', subtitle: 'HÀ Fashion Shop · 市場 06:00 就開',
+        { id: 'hcm4-2', time: '09:45', cat: '購物', title: '★ 濱城市場取奧黛 · 換上', subtitle: 'HÀ Fashion Shop · 市場 06:00 就開',
           lat: 10.7725, lng: 106.6980, booked: '★ 取件',
           meta: [{ icon: 'walk', text: '🚶 飯店走路 9 分' }, { icon: 'clock', text: '市場 06:00–18:00' }],
           photos: [{ src: 'photos/aodai-ha-fashion.jpg', caption: 'HÀ Fashion Shop · 取件時當場試穿，有問題今天就要提，明天早上是最後修改機會' }],
           tip: '⚠️ 一定要當場穿上檢查：袖長、腰身、下擺長度。要修改就今天講，明天 09:00 還能來拿' },
-        { id: 'hcm4-3', time: '08:30', cat: '景點', title: '★ 跟拍（1 小時）· 法式建築群', subtitle: '郵局 → 書街 → 歌劇院 → 市政廳',
-          lat: 10.7799, lng: 106.6999, booked: '★ 需提前預約',
-          meta: [{ icon: 'walk', text: '🚶 四個點互相走路 5 分內' }, { icon: 'ticket', text: '1 小時 ¥699（約 NT$3,000）送 10 張精修' }],
-          photos: [
-            { src: 'photos/photographer-weilan.jpg', caption: '微藍攝影 · 胡志明跟拍，1 小時 699 元送 10 張精修' },
-            { src: 'photos/con-meo-nho.jpg', caption: 'Con Mèo Nhỏ / Little Cats Studio · 書街進去的第一家，綠色門面很好入鏡' }
-          ],
-          tip: '⭐ 晨光最柔、觀光客最少，法式建築群互相走路 5 分鐘 —— 中午來的話人潮和陽光都會毀掉照片。\n⚠️ 想把 10:00 的花咖也納入跟拍要加訂第二小時（約再 NT$3,000）；不加就自己用手機拍' },
-        { id: 'hcm4-4', time: '10:00', cat: '咖啡', title: '★ Nhâm Coffee 花咖（穿奧黛拍照）', subtitle: '195/10/2 Điện Biên Phủ · 平盛郡 · 24 小時',
+        { id: 'hcm4-3', time: '10:30', cat: '景點', title: '★ 自己拍 · 法式建築群', subtitle: '郵局 → 書街 → 歌劇院 → 市政廳',
+          lat: 10.7799, lng: 106.6999,
+          meta: [{ icon: 'walk', text: '🚶 四個點互相走路 5 分內' }, { icon: 'clock', text: '⏱ 抓 1 小時，自己掌握節奏' }],
+          tip: '⭐ 自己拍的好處：不用配合攝影師的時間，想重拍幾次都行。記得帶手機腳架或自拍棒。\n⭐ 這四個點圍成一圈，走路 5 分鐘內，一路拍過去最省時。\n⚠️ 聖母大教堂還在整修（鷹架包住），不用特地繞過去。\n⭐ 如果之後還是想找跟拍：市面上有正規平台（KKday／Klook 的旅拍行程）可以訂，比私訊不認識的帳號安全；自己找的要先確認有實體公司、能開收據、不要先付全額' },
+        { id: 'hcm4-4', time: '11:45', cat: '咖啡', title: '★ Nhâm Coffee 花咖（穿奧黛拍照）', subtitle: '195/10/2 Điện Biên Phủ · 平盛郡 · 24 小時',
           lat: 10.7995, lng: 106.7115,
           meta: [{ icon: 'car', text: '📱 Grab · 市政廳約 12 分' }, { icon: 'clock', text: '白天人少，光線也好' }],
           photos: [{ src: 'photos/nham-coffee.jpg', caption: 'Nhâm Coffee 花咖 · ⚠️ 花的佈置是季節性會換的；另有第十郡 Hoà Hưng 與 Thảo Điền 分店，長相完全不同，別走錯' }],
           tip: '⭐ 奧黛配整牆鮮花，白天拍最好看。\n⚠️ 認明「平盛郡 Điện Biên Phủ」這家才是花咖' },
-        { id: 'hcm4-5', time: '11:15', cat: '景點', title: '新定教堂（粉紅教堂）Tân Định', subtitle: '📸 全粉紅色教堂 · 穿奧黛的經典外拍點',
+        { id: 'hcm4-5', time: '12:45', cat: '景點', title: '新定教堂（粉紅教堂）Tân Định', subtitle: '📸 全粉紅色教堂 · 自己拍',
           lat: 10.7897, lng: 106.6905,
-          meta: [{ icon: 'car', text: '📱 Grab · 花咖約 12 分' }, { icon: 'clock', text: '📸 外拍點，抓 25 分鐘' }],
-          tip: '⭐ 這是西貢最有名的奧黛拍照牆，粉紅色配奧黛非常搶眼。拍完就可以準備換回便服' },
-        { id: 'hcm4-6', time: '11:50', cat: '午餐', title: '新定市場一帶午餐 · 換回便服', subtitle: '粉紅教堂旁邊，走路就到',
+          meta: [{ icon: 'car', text: '📱 Grab · 花咖約 12 分' }, { icon: 'clock', text: '📸 自己拍，抓 30 分鐘' }],
+          tip: '⭐ 西貢最有名的奧黛拍照牆。⭐ 最佳取景點在教堂「對面的人行道」，退遠一點才拍得到整面粉紅外牆 —— ⚠️ 那條路車很多，過馬路小心，別站到車道上。\n⭐ 帶腳架或自拍棒，兩個人可以互拍也能合照' },
+        { id: 'hcm4-6', time: '13:15', cat: '午餐', title: '新定市場一帶午餐 · 換回便服', subtitle: '粉紅教堂旁邊，走路就到',
           lat: 10.7899, lng: 106.6893,
           meta: [{ icon: 'walk', text: '🚶 粉紅教堂走路 3 分' }],
           tip: '餐廳廁所換衣服，奧黛收進防塵袋 —— 等一下要洗頭按摩，奧黛放旁邊的置物櫃' },
-        { id: 'hcm4-7', time: '13:00', cat: '手作', title: '★ Rose Spa DAKAO · 中草藥按摩 + 越式洗頭', subtitle: '36 Trần Quang Khải, Tân Định · 4.8★（271 則）',
+        { id: 'hcm4-7', time: '14:00', cat: '手作', title: '★ Rose Spa DAKAO · 中草藥按摩 + 越式洗頭', subtitle: '36 Trần Quang Khải, Tân Định · 4.8★（271 則）',
           lat: 10.7918, lng: 106.6905, booked: '★ 建議先私訊預約',
           meta: [{ icon: 'walk', text: '🚶 粉紅教堂走路 4 分（230 公尺）' }, { icon: 'clock', text: '09:00–21:00 · ⏱ Combo 要 2 小時' }, { icon: 'ticket', text: 'Combo 5：按摩 1h + 洗頭 1h = 799,000 VND（約 NT$959）' }],
           tip: '⭐ 排在這個時間的三個理由：① 離粉紅教堂只有 230 公尺，穿奧黛拍完直接走過來 ② 取代原本「回飯店休息」那兩小時，恢復效果更好 ③ 洗完頭吹整好直接去搭日落遊船，頭髮狀態最佳。\n⭐ 按摩前會請你填「要用指甲還是指腹」，洗頭時想舒服就勾指腹。\n⭐ 按摩床下方就是 locker，東西不怕被拿走。\n⚠️ 21:00 就關門，所以不能排晚上。\n⚠️ 網路上另有一個地址 19A Mai Thị Lựu（Đa Kao）—— 可能是另一間分店或舊址，出發前用 IG @rosespa_dakao 私訊確認門市與價格' },
-        { id: 'hcm4-8', time: '15:15', cat: '住宿', title: '回飯店 · 放奧黛、整理一下', subtitle: '順便把戰利品卸下來',
+        { id: 'hcm4-8', time: '16:10', cat: '住宿', title: '回飯店 · 放奧黛', subtitle: '⏱ 只有 20 分鐘，放了就走',
           lat: 10.7785, lng: 106.6950,
-          meta: [{ icon: 'car', text: '📱 Grab · 約 8 分' }],
-          tip: '⚠️ 剛洗完頭，別又頂著大太陽亂逛 —— 回飯店換身衣服，傍晚的行程比較體面' },
-        { id: 'hcm4-9', time: '16:10', cat: '景點', title: '同起街 Đồng Khởi · Rue Miche L\'édition', subtitle: 'Union Square, 171 Đồng Khởi · 複合式選品空間',
-          lat: 10.7778, lng: 106.7030,
-          meta: [{ icon: 'car', text: '📱 Grab · 約 6 分' }, { icon: 'clock', text: '10:00–21:00 · ⏱ 抓 25 分鐘' }],
-          photos: [{ src: 'photos/rue-miche.jpg', caption: 'Rue Miche L\'édition · Union Square, 171 Đồng Khởi —— 複合式選品空間' }],
-          tip: '早上跟拍已經走過歌劇院了，這站主要是進 Union Square 看 Rue Miche 旗艦店' },
-        { id: 'hcm4-10', time: '16:40', cat: '交通', title: '走到白藤碼頭 Bến Bạch Đằng', subtitle: '西貢河畔 · 遊船上船處',
+          meta: [{ icon: 'car', text: '📱 Grab · Rose Spa 約 8 分' }, { icon: 'clock', text: '16:30 一定要出門' }],
+          tip: '⚠️ 奧黛放回房間，不然等一下要提著上船、再提去河濱公園。\n⭐ 不想回飯店的話也可以直接去碼頭 —— Rose Spa 的置物櫃用完就得帶走，奧黛就一路提著' },
+        { id: 'hcm4-9', time: '16:40', cat: '交通', title: '白藤碼頭 Bến Bạch Đằng', subtitle: '西貢河畔 · 遊船上船處',
           lat: 10.7735, lng: 106.7065,
-          meta: [{ icon: 'walk', text: '🚶 歌劇院走路 8 分' }, { icon: 'clock', text: '提早 30 分到比較保險' }],
+          meta: [{ icon: 'car', text: '📱 Grab · 飯店約 8 分' }, { icon: 'clock', text: '提早 20 分到比較保險' }],
           tip: '碼頭邊本身就是河濱公園，早到可以先在岸邊晃晃' },
-        { id: 'hcm4-11', time: '17:00', cat: '水上', title: '★ 西貢河日落遊船', subtitle: 'Saigon Signature · 約 2 小時',
+        { id: 'hcm4-10', time: '17:00', cat: '水上', title: '★ 西貢河日落遊船', subtitle: 'Saigon Signature · 約 2 小時',
           lat: 10.7730, lng: 106.7070, booked: '★ 需先訂票',
           meta: [{ icon: 'ticket', text: 'Klook 買一送一 · 兩人約 NT$894' }, { icon: 'clock', text: '17:00 開船 · 日落約 17:30' }],
           tip: '⭐ 水面平視看日落，跟高樓俯瞰完全不同的視角。買一送一等於一人 NT$447。\n⚠️ 訂票時務必再確認開船時間，並看清楚是「自行前往」不含接送' },
-        { id: 'hcm4-12', time: '19:15', cat: '晚餐', title: '★ 最後一晚好好吃一頓', subtitle: '下船後 · 碼頭／同起街一帶',
+        { id: 'hcm4-11', time: '19:15', cat: '晚餐', title: '★ 最後一晚好好吃一頓', subtitle: '下船後 · 碼頭／同起街一帶',
           lat: 10.7740, lng: 106.7050,
           meta: [{ icon: 'walk', text: '🚶 碼頭周邊' }],
           tip: '⭐ 建議先訂位，週五晚上好餐廳會滿',
@@ -370,14 +409,14 @@ window.TRIP_DATA = {
             { name: 'Propaganda Bistro', note: '4.3★ · 文青越式小館' },
             { name: 'Quán Bụi Garden', note: '4.4★ · 道地又乾淨' }
           ] } },
-        { id: 'hcm4-13', time: '20:45', cat: '景點', title: '★ 守添西貢河濱公園（免費夜景）', subtitle: 'Công viên bờ sông Sài Gòn, Thủ Thiêm · 隔河正對第一郡天際線',
+        { id: 'hcm4-12', time: '20:45', cat: '景點', title: '★ 守添西貢河濱公園（免費夜景）', subtitle: 'Công viên bờ sông Sài Gòn, Thủ Thiêm · 隔河正對第一郡天際線',
           lat: 10.7785, lng: 106.7105,
           meta: [{ icon: 'car', text: '📱 Grab · 過守添隧道約 10 分' }, { icon: 'ticket', text: '完全免費 · 無服裝規定 · 不限時' }, { icon: 'clock', text: '戶外公園，晚上也開放' }],
           tip: '⭐ 這就是你想拍的那個點 —— 2023 年底才開的新公園，20 公頃、沿河 600 公尺，從 Ba Son 橋一路到守添隧道。隔著西貢河正對 Bitexco、白藤碼頭、整排第一郡天際線。\n⭐ 為什麼放今天：遊船就停在白藤碼頭，這個公園**就在正對岸** —— 下船吃完飯 Grab 10 分鐘就到，而且你白天剛從水上看過一次，晚上換對岸的角度看第二次。\n⭐ 免費、沒有服裝規定、空間大可以慢慢架手機，比高空酒吧好拍太多。\n⚠️ 那一帶有好幾個相鄰的點（河濱公園、守添隧道觀景堤），出發前在地圖上把確切位置釘好。\n⚠️ Ba Son 橋的人行道不確定是否開放，用 Grab 走隧道最保險；捷運 Ba Son 站在對岸（第一郡側），走過去不一定通',
           alts: { label: '替代方案：想上高空就改這個', items: [
             { name: 'Blank Sky Lounge（Landmark 81 · 75F）', note: '461m 高空 · 免觀景台門票，點一杯飲料就能上（兩人約省 NT$1,400）· ⚠️ 有服裝規定，別穿拖鞋短褲 · 捷運 Tân Cảng 站' }
           ] } },
-        { id: 'hcm4-14', time: '22:15', cat: '住宿', title: '回飯店 · 收行李', subtitle: '明天只剩半天',
+        { id: 'hcm4-13', time: '22:15', cat: '住宿', title: '回飯店 · 收行李', subtitle: '明天只剩半天',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'car', text: '📱 Grab · 約 15 分' }] }
       ]
