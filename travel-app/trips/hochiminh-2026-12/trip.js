@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 16,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 17,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -297,7 +297,7 @@ window.TRIP_DATA = {
         { id: 'hcm2-8', time: '15:50', cat: '購物', title: '★ The New Playground（Vincom B1）', subtitle: 'HELIOS · Push Push · Hades 等數十個越南 local brand',
           lat: 10.7790, lng: 106.7020,
           meta: [{ icon: 'car', text: '📱 Grab · 約 12 分' }, { icon: 'clock', text: '約 10:00–22:00' }],
-          tip: '⭐ Vincom Center Đồng Khởi（72 Lê Thánh Tôn）地下 B1，2025 年 6 月開幕的 local brand 聚落，一次逛幾十家。\n⚠️ 入口在地下樓層，搭手扶梯下去找「The New Playground」招牌。\n⚠️ Push Push 在 20 Nguyễn Văn Nguyễn 另有獨立店' },
+          tip: '⭐ Vincom Center Đồng Khởi（72 Lê Thánh Tôn）地下 B1，2025 年 6 月開幕的 local brand 聚落，一次逛幾十家。\n⚠️ 入口在地下樓層，搭手扶梯下去找「The New Playground」招牌。\n⚠️ Push Push 在 20 Nguyễn Văn Nguyễn 另有獨立店。\n⭐ 順便：Rue Miche L\'édition 在 Union Square（171 Đồng Khởi），離這裡走路 5 分鐘。\n⚠️ 網路上另有一個「26 Lý Tự Trọng」的 The New Playground（就在飯店這條街上）—— 出門前用 Google Maps 確認今天要去哪一個' },
         { id: 'hcm2-9', time: '17:20', cat: '購物', title: '★ 42 Tôn Thất Thiệp 老公寓 + Saigon Kitsch', subtitle: '老公寓每層約 10 間 local brand · 對面 43 號是 Saigon Kitsch',
           lat: 10.7730, lng: 106.7020,
           meta: [{ icon: 'walk', text: '🚶 Vincom 走路 9 分' }, { icon: 'clock', text: '老公寓 08:30–21:00' }],
@@ -306,10 +306,14 @@ window.TRIP_DATA = {
             { src: 'photos/fanci-club.jpg', caption: '延伸選項：Fanci Club · 186 Nguyễn Văn Hưởng, Thảo Điền —— ⭐ 可搭捷運到 Thảo Điền 站，不用塞車 30 分' }
           ],
           tip: '⭐ Saigon Kitsch（Cửa Hàng Hòa Hoa）就在 43 號，隔一條馬路 —— 越南宣傳畫風格的筆記本、漆器、托特包、磁鐵，買伴手禮最好逛的一間，4.0★（321 則）。\n⭐ 這一帶正對 Saigon Centre／高島屋，走路 2 分鐘' },
-        { id: 'hcm2-10', time: '19:00', cat: '購物', title: '高島屋 · 超市採買', subtitle: 'G7 咖啡、腰果、調理包一次補齊',
+        { id: 'hcm2-10', time: '19:00', cat: '購物', title: '高島屋 Takashimaya（= Saigon Centre）· 超市採買', subtitle: '65 Lê Lợi · G7 咖啡、腰果、調理包一次補齊',
           lat: 10.7729, lng: 106.7005,
           meta: [{ icon: 'walk', text: '🚶 老公寓走路 2 分' }, { icon: 'clock', text: '09:30–22:00' }],
-          tip: '⭐ 超市價格透明不用殺價，是買伴手禮最省事的地方。⚠️ 魚露、醬料必須託運' },
+          tip: '⭐ 高島屋就在 Saigon Centre 這棟樓裡（65 Lê Lợi），兩個是同一個地方 —— 網路清單常常分開寫，其實一次就逛完。\n⭐ 樓上是連鎖品牌專櫃區（Vascara、Juno、Charles & Keith 這類），腳酸的時候比走街省力，冷氣也夠。\n⭐ 超市價格透明不用殺價，是買伴手禮最省事的地方。\n⚠️ 魚露、醬料必須託運',
+          alts: { label: '走路 5 分內的延伸（腳還行再去）', items: [
+            { name: 'Saigon Square（77–89 Nam Kỳ Khởi Nghĩa）', note: '⭐ 冷氣室內市集，便宜成衣／包／鞋，要殺價 · 約 09:00–21:00 · 濱城市場旁邊，離高島屋走路 5 分' },
+            { name: 'Vincom Đồng Khởi（72 Lê Thánh Tôn）', note: '就是下午 The New Playground 那棟 · 樓上有連鎖品牌專櫃' }
+          ] } },
         { id: 'hcm2-11', time: '19:50', cat: '手作', title: '★ 越式按摩 / SPA', subtitle: '走了一整天的犒賞 · 60 分鐘',
           lat: 10.7760, lng: 106.7000,
           meta: [{ icon: 'walk', text: '🚶 高島屋周邊走路 5 分' }, { icon: 'ticket', text: '60 分鐘約 300,000–500,000 VND' }],
