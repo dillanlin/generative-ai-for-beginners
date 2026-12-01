@@ -15,7 +15,7 @@
 window.TRIP_DATA = {
   meta: {
     id: 'hochiminh-2026-12',
-    rev: 18,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
+    rev: 19,                        // ★ 改完這個檔案就把 rev 加一號，手機重開才會吃到新版
     title: '胡志明市 5天4夜',
     subtitleEn: 'HO CHI MINH CITY · VIETNAM',
     rangeLabel: '12/1 – 12/5',
@@ -261,66 +261,67 @@ window.TRIP_DATA = {
     {
       n: 2, date: '2026-12-02', title: '★ 逛街日 · 省腳版（全程 Grab 接駁）',
       items: [
-        { id: 'hcm2-1', time: '10:30', cat: '早餐', title: '睡到自然醒 · 早餐', subtitle: '⭐ 今天只出四站，每一段都坐車',
+        { id: 'hcm2-1', time: '10:30', cat: '早餐', title: '睡到自然醒 · 早餐', subtitle: '⭐ 今天只剩三站 · 每一段都坐車',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'clock', text: '⭐ 不趕 —— 店多半 10:00 後才開' }, { icon: 'car', text: '📱 今天全程 Grab，連 500 公尺也叫' }],
           photos: [
             { src: 'photos/jubin-studio.jpg', caption: '今天砍掉的：JUBIN STUDIO · 4B Phan Kế Bính（Đa Kao）—— 嬌小女生取向，想去再自己加' },
             { src: 'photos/chautfifth-takashimaya.jpg', caption: '今天砍掉的：Chautfifth · 288A7 Nam Kỳ Khởi Nghĩa（第三郡）—— 包款配件，高島屋裡也有小櫃' }
           ],
-          tip: '⭐ 昨天走了 18,000 步，今天改成「四站 + 中場按摩」，每一站之間都叫 Grab。\n⭐ 一天 6 趟 Grab，市區 1–2 公里每趟約 25,000–40,000 VND（NT$30–50），全部加起來不到 NT$300 —— 這是今天最省腳的一招。\n⭐ 趕時間或塞車就叫 GrabBike（機車），約一半價錢又不塞，但要戴安全帽、包包抓好。\n⭐ 飯店就在正中央（132 Lý Tự Trọng），中午隨時可以 Grab 回來換鞋、躺 20 分鐘。兩雙鞋輪流穿差很多。\n⭐ 出門前先去藥局（Pharmacity／Long Châu 到處都有）買痠痛貼布和水泡 OK 繃，先貼再走。',
-          alts: { label: '今天砍掉的三站（都在遠的區）', items: [
+          tip: '⭐ 昨天 18,000 步。今天只剩三個購物點，中間插一段回飯店躺平，每一站之間都叫 Grab。\n⭐ 市區 1–2 公里每趟約 25,000–40,000 VND（NT$30–50），今天約 7 趟，全部加起來不到 NT$350 —— 這是最省腳的一招。\n⭐ 趕時間或塞車就叫 GrabBike（機車），約一半價錢又不塞，但要戴安全帽、包包抓好。\n⭐ 出門前先去藥局（Pharmacity／Long Châu 到處都有）買痠痛貼布和水泡 OK 繃，先貼再走。\n⭐ 帶兩雙鞋輪流穿，下午回飯店時換另一雙。',
+          alts: { label: '已去過／今天砍掉的（想補再自己加）', items: [
+            { name: 'Saigon Square ✅ 已去過', note: '12/1 已經去了' },
+            { name: 'into.eight ✅ 已去過', note: '12/1 已經去了' },
+            { name: '高島屋／Saigon Centre ✅ 已去過', note: '12/1 已經去了 · 伴手禮超市如果還沒買，第五天還有機會' },
             { name: 'The Highball Garment Store', note: '48/2/1 Mê Linh, 平盛郡 · 5.0★ 男裝工裝古著 · 太遠，單程 Grab 12 分' },
             { name: 'JUBIN STUDIO', note: '4B Phan Kế Bính, Đa Kao · 本來就只是速逛點' },
-            { name: 'Chautfifth（第三郡店）', note: '288A7 Nam Kỳ Khởi Nghĩa · 高島屋已經去過，那邊有小櫃' },
-            { name: 'into.eight ✅ 已去過', note: '12/1 已經去了' },
-            { name: '高島屋／Saigon Centre ✅ 已去過', note: '12/1 已經去了 · 伴手禮超市如果還沒買，第五天 Marou 那段可以補' }
+            { name: 'Chautfifth（第三郡店）', note: '288A7 Nam Kỳ Khởi Nghĩa · 高島屋已經去過，那邊有小櫃' }
           ] } },
         { id: 'hcm2-2', time: '11:30', cat: '購物', title: '★ Trần Quang Diệu 服飾街', subtitle: '⭐ Viery（14 號）· BunnyHill（25 號）· WARDROBE ARC',
           lat: 10.7903, lng: 106.6793,
-          meta: [{ icon: 'car', text: '📱 Grab · 飯店約 12 分' }, { icon: 'clock', text: '⏱ 1 小時 · 今天唯一的戶外街' }],
+          meta: [{ icon: 'car', text: '📱 Grab · 飯店約 12 分' }, { icon: 'clock', text: '⏱ 1 小時 30 分 · 今天唯一的戶外街' }],
           photos: [
             { src: 'photos/bunnyhill-concept.jpg', caption: 'BunnyHill Concept · 25 Trần Quang Diệu —— oversized 剪裁' },
             { src: 'photos/bunnyhill-map-q3.jpg', caption: '三郡逛街地圖 —— 這條街整條都是 local brand 選品店' }
           ],
-          tip: '⭐ 必逛 Viery（14 Trần Quang Diệu, 10:00–22:00）—— 當代女裝、洋裝與套裝。\n⚠️ 今天唯一要在戶外走的一站，但這條街只有約 300 公尺，店都在路邊一樓。\n⭐ 走不動就只攻 14 號和 25 號兩間，其他略過。\n❌ Tiemmem 不用去' },
-        { id: 'hcm2-3', time: '12:45', cat: '午餐', title: '午餐 · 挑有冷氣的坐久一點', subtitle: '⭐ 不要站著吃路邊攤，今天要讓腳休息',
+          tip: '⭐ 必逛 Viery（14 Trần Quang Diệu, 10:00–22:00）—— 當代女裝、洋裝與套裝。\n⚠️ 今天唯一要在戶外走的一站，但這條街只有約 300 公尺，店都在路邊一樓。\n⭐ 現在只剩三站，這裡可以慢慢逛不用趕；真的走不動就只攻 14 號和 25 號兩間。\n❌ Tiemmem 不用去' },
+        { id: 'hcm2-3', time: '13:00', cat: '午餐', title: '午餐 · 挑有冷氣的坐久一點', subtitle: '⭐ 不要站著吃路邊攤，今天要讓腳休息',
           lat: 10.7890, lng: 106.6820,
           meta: [{ icon: 'car', text: '📱 Grab · 服飾街附近' }, { icon: 'clock', text: '⏱ 坐滿 1 小時，不要趕' }],
-          tip: '⭐ 今天的午餐是「休息站」不只是吃飯 —— 找冷氣餐廳，鞋子脫掉讓腳透氣 20 分鐘。\n⭐ 吃完直接 Grab 進第一郡，下午三站全部是室內平地' },
-        { id: 'hcm2-4', time: '14:15', cat: '購物', title: '★ The New Playground（Vincom Đồng Khởi）', subtitle: 'HELIOS · Push Push · Hades 等數十個越南 local brand',
-          lat: 10.7790, lng: 106.7020,
-          meta: [{ icon: 'car', text: '📱 Grab · 約 12 分' }, { icon: 'clock', text: '⏱ 1 小時 30 分 · 約 10:00–22:00' }, { icon: 'walk', text: '🏢 室內平地 · 有電扶梯和座位' }],
-          tip: '⭐ Vincom Center Đồng Khởi（72 Lê Thánh Tôn）地下樓，2025 年 6 月開幕的 local brand 聚落，一次逛幾十家 —— 腳酸時最划算的一站，走幾步就換一家。\n⭐ 樓上還有 Vascara、Juno、Charles & Keith 這些連鎖專櫃，順便一起掃。\n⚠️ 入口在地下樓層，搭手扶梯下去找「The New Playground」招牌。\n⚠️ 網路上另有一個「26 Lý Tự Trọng」的 The New Playground（就在飯店這條街上）—— 出門前用 Google Maps 確認今天要去哪一個。\n⭐ 順便：Rue Miche L\'édition 在 Union Square（171 Đồng Khởi），走路 5 分鐘。\n⚠️ Push Push 在 20 Nguyễn Văn Nguyễn 另有獨立店' },
-        { id: 'hcm2-5', time: '16:00', cat: '手作', title: '★ 中場按摩 · 把腳救回來', subtitle: '⭐ 腳底按摩 60 分 · 刻意排在下午不是晚上',
-          lat: 10.7770, lng: 106.7010,
-          meta: [{ icon: 'car', text: '📱 Grab · Vincom 附近' }, { icon: 'clock', text: '⏱ 60–90 分' }, { icon: 'ticket', text: '腳底 60 分約 200,000–300,000 VND（約 NT$240–360）' }],
-          tip: '⭐ 這是今天改動最大的一點 —— 本來排在晚上 19:50「犒賞」，但那時候腳已經廢了。移到下午 4 點，等於把一天切兩半，後半段是一雙新的腳。\n⭐ 累的時候點「腳底按摩（massage chân／foot massage）」比全身更有效，而且便宜一半。想一起解背痛就加 30 分鐘肩頸。\n⭐ 第一郡這一帶走幾步就一間，Google 挑 4.5★ 以上、門口有明確標價的；小費另計約 50,000–100,000 VND。\n⚠️ 跟 Day4 的 Rose Spa 不衝突 —— 那場是中草藥按摩＋越式洗頭，性質不同' },
-        { id: 'hcm2-6', time: '17:45', cat: '購物', title: '★ 42 Tôn Thất Thiệp 老公寓 + Saigon Kitsch', subtitle: '老公寓每層約 10 間 local brand · 對面 43 號是 Saigon Kitsch',
+          tip: '⭐ 今天的午餐是「休息站」不只是吃飯 —— 找冷氣餐廳，鞋子脫掉讓腳透氣 20 分鐘' },
+        { id: 'hcm2-4', time: '14:30', cat: '購物', title: '★ 42 Tôn Thất Thiệp 老公寓 + Saigon Kitsch', subtitle: '老公寓每層約 10 間 local brand · 對面 43 號是 Saigon Kitsch',
           lat: 10.7730, lng: 106.7020,
-          meta: [{ icon: 'car', text: '📱 Grab · 約 5 分（走路 9 分也行，但今天別走）' }, { icon: 'clock', text: '老公寓 08:30–21:00' }, { icon: 'walk', text: '⚠️ 今天唯一要爬樓梯的一站' }],
+          meta: [{ icon: 'car', text: '📱 Grab · 約 10 分' }, { icon: 'clock', text: '老公寓 08:30–21:00 · ⏱ 1 小時 15 分' }, { icon: 'walk', text: '⚠️ 今天唯一要爬樓梯的一站' }],
           photos: [
             { src: 'photos/ton-that-thiep-42.jpg', caption: '42 Tôn Thất Thiệp · 兩幢前後都要逛；附近還有古著店 culcat thrift mama 與調香店' },
             { src: 'photos/fanci-club.jpg', caption: '延伸選項：Fanci Club · 186 Nguyễn Văn Hưởng, Thảo Điền —— ⭐ 可搭捷運到 Thảo Điền 站，不用塞車 30 分' }
           ],
-          tip: '⚠️ 老公寓沒有電梯，要爬 4 層樓 —— 所以刻意排在剛按完腳之後，這時候最有力。\n⭐ 爬不動就只逛一、二樓，或整站跳過直接去 Saigon Square（那裡是平地）。\n⭐ Saigon Kitsch（43 號，隔一條馬路）—— 宣傳畫風格的筆記本、漆器、托特包、磁鐵，買伴手禮最好逛的一間，4.0★（321 則）' },
-        { id: 'hcm2-7', time: '19:00', cat: '購物', title: '★ Saigon Square（冷氣室內市集）', subtitle: '77–89 Nam Kỳ Khởi Nghĩa · 便宜成衣／包／鞋 · 要殺價',
-          lat: 10.7725, lng: 106.6990,
-          meta: [{ icon: 'car', text: '📱 Grab · 約 5 分' }, { icon: 'clock', text: '約 09:00–21:00 · ⏱ 抓 1 小時' }, { icon: 'walk', text: '🏢 室內平地 · 冷氣很強' }],
-          tip: '⭐ 你昨天看到那份推薦清單上唯一還沒排到的點 —— 就在濱城市場旁邊，攤位密集、全部在同一層，走幾步換一攤，是今天最省腳的收尾。\n⭐ 開價砍一半起跳，成交大概落在開價的 5–7 折；現金比較好談。\n⚠️ 21:00 就關，別拖到太晚。\n⚠️ 這裡以平價成衣和仿品為主，要正版連鎖品牌就回 Vincom 或高島屋樓上' },
-        { id: 'hcm2-8', time: '20:15', cat: '晚餐', title: '第一郡晚餐 · 逛完好好吃一頓',
+          tip: '⚠️ 老公寓沒有電梯，要爬 4 層樓 —— 按摩改回晚上之後，這站就刻意移到下午，趁腳還有力先爬完。\n⭐ 爬不動就只逛一、二樓，剩下的時間拿去飯店多躺一下。\n⭐ Saigon Kitsch（43 號，隔一條馬路）—— 宣傳畫風格的筆記本、漆器、托特包、磁鐵，買伴手禮最好逛的一間，4.0★（321 則）' },
+        { id: 'hcm2-5', time: '16:00', cat: '住宿', title: '★ 回飯店躺平 · 換另一雙鞋', subtitle: '⭐ 不是浪費時間，是今天走得完的關鍵',
+          lat: 10.7785, lng: 106.6950,
+          meta: [{ icon: 'car', text: '📱 Grab · 約 5 分' }, { icon: 'clock', text: '⏱ 躺 1 小時' }],
+          tip: '⭐ Saigon Square 去過了，空出來的時間拿來休息 —— 飯店就在正中央，來回 10 分鐘。\n⭐ 躺著把腳抬高靠牆 10 分鐘，消腫最快；戰利品順便放回房間，晚上不用提。\n⭐ 換上另一雙鞋再出門，下半場差很多' },
+        { id: 'hcm2-6', time: '17:15', cat: '購物', title: '★ The New Playground（Vincom Đồng Khởi）', subtitle: 'HELIOS · Push Push · Hades 等數十個越南 local brand',
+          lat: 10.7790, lng: 106.7020,
+          meta: [{ icon: 'car', text: '📱 Grab · 約 5 分' }, { icon: 'clock', text: '⏱ 1 小時 45 分 · 約 10:00–22:00' }, { icon: 'walk', text: '🏢 室內平地 · 有電扶梯和座位' }],
+          tip: '⭐ 刻意放在最後 —— 室內、冷氣、平地、有椅子，走幾步就換一家店，是腳最酸的時候最好逛的一站。\n⭐ Vincom Center Đồng Khởi（72 Lê Thánh Tôn）地下樓，2025 年 6 月開幕的 local brand 聚落。樓上還有 Vascara、Juno、Charles & Keith 這些連鎖專櫃。\n⚠️ 入口在地下樓層，搭手扶梯下去找「The New Playground」招牌。\n⚠️ 網路上另有一個「26 Lý Tự Trọng」的 The New Playground（就在飯店這條街上）—— 出門前用 Google Maps 確認。\n⭐ 順便：Rue Miche L\'édition 在 Union Square（171 Đồng Khởi），走路 5 分鐘。\n⚠️ Push Push 在 20 Nguyễn Văn Nguyễn 另有獨立店' },
+        { id: 'hcm2-7', time: '19:15', cat: '手作', title: '★ 越式按摩 · 一天的犒賞', subtitle: '60–90 分鐘 · 逛完直接按，按完去吃飯',
+          lat: 10.7770, lng: 106.7010,
+          meta: [{ icon: 'car', text: '📱 Grab · Vincom 附近' }, { icon: 'clock', text: '⏱ 60–90 分' }, { icon: 'ticket', text: '腳底 60 分約 200,000–300,000 VND · 全身 60 分約 300,000–500,000' }],
+          tip: '⭐ 腳酸的話點「腳底按摩（massage chân／foot massage）」比全身更有效，而且便宜一半；想一起解肩頸就加 30 分鐘。\n⭐ 第一郡這一帶走幾步就一間，Google 挑 4.5★ 以上、門口有明確標價的；小費另計約 50,000–100,000 VND。\n⭐ 晚上很滿，下午先打電話或用 Grab 地圖找好店訂位。\n⚠️ 跟 Day4 的 Rose Spa 不衝突 —— 那場是中草藥按摩＋越式洗頭，性質不同' },
+        { id: 'hcm2-8', time: '20:45', cat: '晚餐', title: '第一郡晚餐 · 按完再好好吃一頓',
           lat: 10.7745, lng: 106.7020,
           meta: [{ icon: 'car', text: '📱 Grab · 約 5 分' }],
-          tip: '⭐ 今天最後一站了，慢慢吃',
+          tip: '⭐ 今天最後一站了，慢慢吃。\n⚠️ 有些餐廳 21:30–22:00 就最後點餐，先看一下營業時間',
           alts: { label: '餐廳備案（3 間）', items: [
             { name: 'Secret Garden', note: '4.4★ · 頂樓花園越菜，氣氛好' },
             { name: 'Propaganda Bistro', note: '4.3★ · 文青越式小館' },
             { name: 'Quán Bụi Garden', note: '4.4★ · 道地又乾淨' }
           ] } },
-        { id: 'hcm2-9', time: '21:30', cat: '住宿', title: '回飯店休息', subtitle: '明天 08:00 團車就來接',
+        { id: 'hcm2-9', time: '22:00', cat: '住宿', title: '回飯店休息', subtitle: '明天 08:00 團車就來接',
           lat: 10.7785, lng: 106.6950,
           meta: [{ icon: 'car', text: '📱 Grab · 約 5 分（今天別走回去）' }],
-          tip: '⭐ 睡前用熱水泡腳 10 分鐘，再躺著把腳抬高靠牆 10 分鐘 —— 消腫最快。\n⭐ 明天是整天坐船坐車的湄公河團，剛好讓腳休息一整天' }
+          tip: '⭐ 睡前用熱水泡腳 10 分鐘，再躺著把腳抬高靠牆 10 分鐘。\n⭐ 明天是整天坐船坐車的湄公河團，剛好讓腳休息一整天。07:30 早餐，08:00 團車到' }
       ]
     },
     {
